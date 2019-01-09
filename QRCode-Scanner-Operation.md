@@ -1,5 +1,5 @@
 ## Abstract
-QRCode scanning to authorize an MSO subscriber (in this case, onboarding a medical device onto the subscriber's WiFi network. 
+This document describes QRCode scanning to authorize an MSO subscriber (in this case, onboarding a medical device onto the subscriber's WiFi network.) 
 
 ## Application
 Source code for this application is in the `micronets-idora-client` repository. It is a multi-platform mobile application written using the Cordova framework. 
