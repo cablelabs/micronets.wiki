@@ -20,7 +20,7 @@ Things to check when the demo doesn't work.
 * To restart the app, click RED button
 * To shutdown, hold RED button
 * For more debug information, check reg-server logs
-* For more information about the device, see the Protomed User Manual wiki page
+* For more information about the device, see the [Protomed User Manual](https://github.com/cablelabs/micronets/wiki/Protomed-Device-User-Manual)
 
 ## QRCode Scanner (iPhone)
 * iOS PIN 1 2 4 8 1 6
