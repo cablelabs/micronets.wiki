@@ -1,6 +1,7 @@
-Things to check when the demo doesn't work. This is broken into two sections - the front end user experience and the back end network provisioning (flows, etc)
+Things to check when the demo doesn't work. This is broken into two sections - the front end user experience and the back end network provisioning.
 
 # Front End (clinic browser)
+Here for things related to getting the certificates installed on the device (Was the device able to receive and install the certificate)
 
 ## All Machines (VMs)
 
@@ -61,4 +62,5 @@ Things to check when the demo doesn't work. This is broken into two sections - t
 
 ```
 
-# Backend (gateway, etc)
+# Backend
+Here for things related to the provisioning of subnets (Is device able to connect to the new SSID)
