@@ -6,7 +6,7 @@ Things to check when the demo doesn't work.
 * /etc/micronets/docker-update script
     * Ensure URLS and ports are correct
 * /etc/nginx/sites-enabled/*
-    * Check virtual host files for correct proxy locations
+    * Check virtual host files for correct proxy-pass entries
 
 ## ProtoMed Device
 
