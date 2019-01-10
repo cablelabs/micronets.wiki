@@ -2,19 +2,19 @@ Things to check when the demo doesn't work.
 
 ## All Machines (VMs)
 
-* /etc/hosts file if not using DNS
-* /etc/micronets/docker-update script
+* `/etc/hosts` file if not using DNS
+* `/etc/micronets/docker-update` script
     * Ensure URLS and ports are correct
-* /etc/nginx/sites-enabled/*
+* `/etc/nginx/sites-enabled/*`
     * Check virtual host files for correct proxy-pass entries
 
 ## ProtoMed Device
 
-* Ensure visitors or micronets-hs SSID is available
-* ssh in (micronets-dev:858CoalCreek)
+* Ensure `visitors` or `micronets-hs` SSID is available
+* ssh in `micronets-dev:858CoalCreek`
     * Check /etc/micronets/config/thisRegistration.json. 
-    * Check that URL has matching host entry in /etc/hosts if not using DNS
-* To change device profile, create a symlink from ./config/thisDevice to one of the profiles in ./config/devices
+    * Check that URL has matching host entry in `/etc/hosts` if not using DNS
+* To change device profile, create a symlink from `/etc/micronets/config/thisDevice` to one of the profiles in `/etc/micronets/config/devices`
 * Ensure mode switch (on side) is correct for clinic or DPP
 * To restart the app, click RED button
 * To shutdown, hold RED button
@@ -25,14 +25,14 @@ Things to check when the demo doesn't work.
 * iOS PIN 1 2 4 8 1 6
 * App == IdOra
 * To change the IdOra Server URL (for Logins), use the Settings menu (upper right corner)
-* Login account is grandma:grandma
-* To permanently change the default IdOra Server URL, edit www/index.html in the Idora Client repo and rebuild the application. The instructions are in the README file. You'll need an iOS developer account and you'll need to attempt a build (cordova run) and then open the xcode project, set your developer ID, then build again.
+* Login account is `grandma:grandma`
+* To permanently change the default IdOra Server URL, edit `www/index.html` in the `micronets-idora-client` repo and rebuild the application. The instructions are in the README file. You'll need an iOS developer account and you'll need to attempt a build (cordova run) and then open the xcode project, set your developer ID, then build again.
 * You may be prompted to allow app from untrusted developer (me!). You'll have to allow this in Settings
 
 ## Registration Server
 
-* Check the MSO list (/etc/micronets/config/reg-server.conf) for correct URLS (used for the MSO dropdown menu). You need both auth-server and mso-portal URLS. NOTE: This file is on the VM itself, as the config folder is mounted by the docker container.
-* For the clinic webapp, make sure you are using the correct proxy location, eg. /micronets in your browser URL
+* Check the MSO list `/etc/micronets/config/reg-server.conf` for correct URLS (used for the MSO dropdown menu). You need both `auth-server` and `mso-portal` URLS. NOTE: This file is on the VM itself, as the config folder is mounted by the docker container.
+* For the clinic webapp, make sure you are using the correct proxy location, eg. `/micronets` in your browser URL
 * Make sure you have popups enabled (popup checker should tell you)
 * Make sure ProtoMed device has correct reg-server URL (see above)
 * If you are getting errors in the popup when you select the MSO, see Authorization Server section
@@ -40,8 +40,8 @@ Things to check when the demo doesn't work.
 ## Authorization Server
 
 * If you are getting a 500 error, the MSO portal and/or MongoDB is probably not up. Also check docker-update script for correct URLS
-* if you are getting a 502 error, problem is probably related to the API between the mso-portal and the identity-server
-* If the onboarding hangs, probably not receiving the CSR Template or CERT from the identity-server
+* if you are getting a 502 error, problem is probably related to the API between the MSO Portal and the Identity Server
+* If the onboarding hangs, it is probably not receiving the CSR Template or CERT from the Identity Server
 
 ## Example host file if not using DNS (clinic VM)
 ```
