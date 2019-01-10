@@ -10,9 +10,10 @@ Things to check when the demo doesn't work.
 
 ## ProtoMed Device
 
+* Check red power switch on side of device and power on with red button.
 * Ensure `visitors` or `micronets-hs` SSID is available
 * ssh in `micronets-dev:858CoalCreek`
-    * Check /etc/micronets/config/thisRegistration.json. 
+    * Check `/etc/micronets/config/thisRegistration.json`. 
     * Check that URL has matching host entry in `/etc/hosts` if not using DNS
 * To change device profile, create a symlink from `/etc/micronets/config/thisDevice` to one of the profiles in `/etc/micronets/config/devices`
 * Ensure mode switch (on side) is correct for clinic or DPP
