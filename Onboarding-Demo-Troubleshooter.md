@@ -11,7 +11,7 @@ Things to check when the demo doesn't work.
 ## ProtoMed Device
 
 * Check red power switch on side of device and power on with red button.
-* Ensure `visitors` or `micronets-hs` SSID is available
+* Ensure `visitors` or `micronets-hs` SSID is available and device is connected to WiFi
 * ssh in `micronets-dev:858CoalCreek`
     * Check `/etc/micronets/config/thisRegistration.json`. 
     * Check that URL has matching host entry in `/etc/hosts` if not using DNS
