@@ -1,4 +1,6 @@
-Things to check when the demo doesn't work.
+Things to check when the demo doesn't work. This is broken into two sections - the front end user experience and the back end network provisioning (flows, etc)
+
+# Front End (clinic browser)
 
 ## All Machines (VMs)
 
@@ -58,3 +60,5 @@ Things to check when the demo doesn't work.
 10.36.32.134	nccoe-mud.micronets.in nccoe-mso-api.micronets.in
 
 ```
+
+# Backend (gateway, etc)
