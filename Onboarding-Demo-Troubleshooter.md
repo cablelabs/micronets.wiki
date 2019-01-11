@@ -59,8 +59,66 @@ Here for things related to getting the certificates installed on the device (was
 10.36.32.133	nccoe-mm-api nccoe-mm-api.micronets.in
 10.36.32.133	nccoe-ca nccoe-ca.micronets.in
 10.36.32.134	nccoe-mud.micronets.in nccoe-mso-api.micronets.in
+```
+
+## Gateway
+
+### Micronets Gateway Service
+
+* Make sure the interface configurations are correct in /etc/network/interfaces
+
+* Ensure the gateway service is configured to connect to the correct websocket destination/proxy and that it has a unique path. These are set via the WEBSOCKET_SERVER_ADDRESS/WEBSOCKET_SERVER_PORT and WEBSOCKET_SERVER_PATH. For example, in the BaseConfig section of config.py:
 
 ```
+   WEBSOCKET_SERVER_ADDRESS = "ws-proxy-api.micronets.in"
+   WEBSOCKET_SERVER_PORT = 5050
+   WEBSOCKET_SERVER_PATH = '/micronets/v1/ws-proxy/my-gateway-name'
+```
+
+Note the Micronets Gateway Service should be running the DnsmasqTestingConfig or DnsmasqProductionConfig - which use variables from the BaseConfig.
+
+* Ensure that the Micronets Manager is connecting to or hosting the same websocket. And ensure it's associated the gateway with a "switch config" block that corresponds to the gateway. (TODO: Link to an example)
+
+Note: This is temporary until [Micronets gateway task #25](https://github.com/cablelabs/micronets-gw/issues/25) is complete
+
+* Check the status of the micronets gateway service:
+ 
+```
+   sudo systemctl status micronets-gw.service
+```
+
+* Ensure that the gateway service is able to connect to its websocket control connection. Look for an entry like the following in the /opt/micronets-gw/micronets-gw.log file:
+
+```
+   micronets-gw-service: INFO WSConnector: init_connect opened wss://ws-proxy-api.micronets.in:5050/micronets/v1/ws-proxy/my-micronets-gateway.
+```
+
+Note that there may be more than one of these entries in the log file if/when the control connection is interrupted/restarted.
+
+* If connecting via a proxy, ensure that the peer is connected. Look for an entry like the following in the /opt/micronets-gw/micronets-gw.log file:
+
+```
+   WSConnector: HELLO handshake complete.
+```
+
+* Some subnet/device definitions require DNS names to be resolved - and will return the caller of the REST API an error if they cannot be resolved. Look for entries like this in /opt/micronets-gw/micronets-gw.log:
+
+```
+   Returning status 400 for POST request for /micronets/v1/dhcp/subnets/WiredSubnet-001/devices:
+   Supplied hostname 'www.blah.com' in field 'allowHosts' of 
+   '{'deviceId': 'MyWiredDevice01', 'macAddress': {'eui48': 'b8:27:eb:75:a4:8a'}, 'networkAddress': {'ipv4': '192.168.250.11'}, 'allowHosts': ['www.blah.com']}' 
+   is not valid: [Errno -2] Name or service not known
+```
+
+The fix for this is to ensure that DNS resolves are setup (either via DHCP or /etc/network/interfaces) or by adding an entry or entries to /etc/hosts.
+
+### Micronet DHCP Troubleshooting
+
+* TBD
+
+### HostAP Troubleshooting
+
+* TBD
 
 # Backend
 Here for things related to the provisioning of subnets (is device able to connect to the new SSID?)
