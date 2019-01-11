@@ -11,7 +11,7 @@ The Registration Server provides a web portal for clinic staff to manage the dev
 ### Preliminary Setup
 The initial state of a device is that it is provisioned onto the clinic wifi, and does not yet have any subscriber network certificates or credentials. As part of the clinic provisioning, it has the URL of the registration server baked in.
 
-The patient/subscriber is at the clinic with their mobile device, which has an MSO provided app that facilitates web page logins via scanning a QRCode.
+The patient/subscriber is at the clinic with their mobile device, which has an MSO provided app installed that facilitates web page logins via scanning a QRCode.
 
 ### Onboarding Process
 A clinic representative assists the subscriber in selecting a medical device and initiates the onboard operation by pressing a button on the device, which causes an advertise message to be sent to the server.
