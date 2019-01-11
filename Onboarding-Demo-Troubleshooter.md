@@ -61,6 +61,9 @@ Here for things related to getting the certificates installed on the device (was
 10.36.32.134	nccoe-mud.micronets.in nccoe-mso-api.micronets.in
 ```
 
+# Backend
+Here for things related to the provisioning of subnets (is device able to connect to the new SSID?)
+
 ## Gateway
 
 ### Micronets Gateway Service
@@ -120,5 +123,3 @@ The fix for this is to ensure that DNS resolves are setup (either via DHCP or /e
 
 * TBD
 
-# Backend
-Here for things related to the provisioning of subnets (is device able to connect to the new SSID?)
