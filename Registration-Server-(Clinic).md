@@ -29,3 +29,6 @@ When the CSR Template is received, it is returned to the device, which has been 
 The device generates a CSR and submits it to the Registration Server, which forwards it to the MSO Portal, which forwards it to the Identity Server. The Identity Server creates a certificate and returns it down the chain to the device. Certain metadata such as the subscriber's SSID are also returned as part of the response.
 
 The device installs the certificate and configures the `wpa_supplicant` file. When the subscriber returns home with the device, it will automatically connect to the subscriber's WiFi.
+
+## Installation
+* TBD
