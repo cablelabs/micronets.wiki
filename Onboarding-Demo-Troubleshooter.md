@@ -112,7 +112,7 @@ Note that there may be more than one of these entries in the log file if/when th
 
 The fix for this is to ensure that DNS resolves are setup (either via DHCP or /etc/network/interfaces) or by adding an entry or entries to /etc/hosts.
 
-### Micronet DHCP Troubleshooting
+### Micronets DHCP Troubleshooting
 
 * TBD
 
