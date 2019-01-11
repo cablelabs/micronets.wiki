@@ -30,5 +30,7 @@ The device generates a CSR and submits it to the Registration Server, which forw
 
 The device installs the certificate and configures the `wpa_supplicant` file. When the subscriber returns home with the device, it will automatically connect to the subscriber's WiFi.
 
+### Sequence Diagram
+
 ## Installation
-* TBD
+Detailed instructions for building and installing the Registration Server can be found [here](https://github.com/cablelabs/micronets-reg-server)
