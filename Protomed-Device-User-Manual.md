@@ -5,7 +5,7 @@ It consists of a Raspberry Pi Zero W, an OLED display, a Powerboost 500 charge u
 
 ![](https://github.com/cablelabs/micronets-pi/blob/master/device/pictures/ProtomedOperation.png)
 ## Developers
-The repository for the Protomed device is [micronets-mso-portal-stub](https://github.com/cablelabs/micronets-mso-portal-stub). In addition to the source code, it includes construction details and 3D printable STL files for the plastic case.
+The repository for the Protomed device is [micronets-pi](https://github.com/cablelabs/micronets-pi). In addition to the source code, it includes device construction details, bill of materials and 3D printable STL files for the plastic case.
 ## Operation
 
 ### Battery
