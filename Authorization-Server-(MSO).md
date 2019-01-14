@@ -12,7 +12,7 @@ The Authorization Server provides authentication for subscriber logins and for t
 
 ## Operation
 ### Website (service) Setup
-The subscriber navigates to the IdOra portal at `https://mycable.co/idora`. Login and then click the Websites tab to set up an authorized service. You will be redirected (OAUTH2) to this server's login screen. If you accept, an access token will be generated and returned to the Idora portal. More information [here]()https://github.com/cablelabs/micronets/wiki/Idora-Server-(credential-server)
+The subscriber navigates to the IdOra portal at `https://mycable.co/idora`. The subscriber logs in and then clicks the Websites tab to set up an authorized service. The subscriber will be redirected (OAUTH2) to this server's login screen. If the subscriber accepts the described action, an access token will be generated and returned to the Idora portal. More information [here]()https://github.com/cablelabs/micronets/wiki/Idora-Server-(credential-server)
 
 ### Remote Login
 The subscriber navigates to the login screen for a service that has been previously authorized (see above). When the QRCode appears, the subscriber scans it with the MSO provided mobile app. (The subscriber has already logged in to the IdOra account from the mobile app). The metadata (serviceID, sessionID) from the QRCode is sent to the IdOra Server along with the subscriber's ID. If IdOra has an access token for that subscriber/service, a remote login request is sent to this server and the subscriber is automatically logged in.
