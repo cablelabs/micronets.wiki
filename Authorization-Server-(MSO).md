@@ -5,7 +5,7 @@ The Authorization Server is an OAUTH compliant server that is part of the MSO in
 The Authorization Server was initially part of IdOra, a project that was originally developed by Bob Lund (CableLabs). This implementation is a derivation of the original codebase, with minor changes required to integrate it into the Micronets ecosystem.
 
 ## Developers
-The repository for the Registration Server is [micronets-auth-server](https://github.com/cablelabs/micronets-auth-server)
+The repository for the Authorization Server is [micronets-auth-server](https://github.com/cablelabs/micronets-auth-server)
 
 ## Overview
 The Authorization Server provides authentication for subscriber logins and for the generation of OAUTH access tokens to be used at a later time for remote logins (by scanning a QRCode instead of providing username/password)
