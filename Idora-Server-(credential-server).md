@@ -8,7 +8,7 @@ The IdOra project was originally developed by Bob Lund (CableLabs). This impleme
 The repository for the Registration Server is [micronets-idora-server](https://github.com/cablelabs/micronets-idora-server)
 
 ## Overview
-The Idora Server provides a web portal for the subscriber to select and authorize access to third party services. This is done using standard OAUTH2 api requests to request and subsequently store the subscriber's access tokens.
+The Idora Server provides a web portal for the subscriber to select and authorize access to third party services. This is done using standard OAUTH2 api requests to request and subsequently store the subscriber's access tokens. It also provides an API to present access tokens to pre-authorized services on behalf of the subscriber.
 
 ## Operation
 ### Website (service) Setup
