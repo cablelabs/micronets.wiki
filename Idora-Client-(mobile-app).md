@@ -5,7 +5,7 @@ The Idora Client is Cordova based multi-platform mobile app used to scan QRCodes
 The repository for the Idora Client is [micronets-idora-client](https://github.com/cablelabs/micronets-idora-client)
 
 ## Overview
-This application is an HTML5 based application built using the [Cordova](https://cordova.apache.org/) platform. No native code is required, just html, css, and javascript. The application provides for user account management, logging in, and scanning/submitting QRCodes.
+This application is HTML5 based, built using the [Cordova](https://cordova.apache.org/) platform. No native code is required, just html, css, and javascript. The application provides for user account management, logging in, and scanning/submitting QRCodes.
 
 ## Operation
 ### Setup
