@@ -1,5 +1,5 @@
 ## Abstract
-Docker images are created on development/build machines and published to a remote registry. On the deployment side, docker images are pulled and stored in a local registry and finally instantiated at runtime as Docker containers.
+Docker images are created on development/build machines and published to a remote registry. On the deployment side, docker images are pulled from the remote registry, stored in the local registry and finally instantiated at runtime as Docker containers.
 
 ## Prerequisites
 * A private registry host, such as **Artifactory** or **GitLab** must be setup as place to store the docker images
