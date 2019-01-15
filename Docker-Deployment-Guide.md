@@ -54,8 +54,8 @@ docker rm -f micronets-reg-server
 # Run the image (create a container) and give it a name.
 docker run -d --name=micronets-reg-server -e someenv -p 3000:3000 community.cablelabs.com:4567/micronets-docker/micronets-reg-server:latest
 ```
-## Create a `systemd` configuration file
-This will ensure that your Docker container will start at system startup.
+### Create a systemd configuration file
+This will ensure that your Docker container will start every time the system reboots.
 Add a configuration file: `/etc/systemd/system/micronets-reg-server.service`
 
 ```
