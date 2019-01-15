@@ -36,7 +36,7 @@ Publish the Docker image to your remote registry.
 `docker login community.cablelabs.com:4567; docker push community.cablelabs.com:4567/micronets-docker/micronets-reg-server`
 
 ## Deployment
-Docker containers can be named at runtime. Doing so will ensure that the container that is created with `docker run` can be stopped and restarted using the name given to the container. It also allows the container to be started and stopped using the standard unix `systemd` facility.
+Docker containers can be named at runtime. Doing so will ensure that the container created with `docker run` can be stopped and restarted using the name given to the container. It also allows the container to be started and stopped using the standard unix `systemd` facility.
 
 ### Docker image installation
 To download a Docker image from a remote repository, use the `docker pull` command:
