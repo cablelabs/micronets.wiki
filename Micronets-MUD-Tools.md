@@ -12,6 +12,6 @@ The MUD Manager is currently used as a utility service for the [Micronets Manage
 
 ## Link(s) to details on how to build
 
-This can be found [in the MUD Tools README](https://github.com/cablelabs/micronets-mud-tools#11-running-the-mud-manager-manually)
+Instructions for building and running the MUD Manager can be found [in the MUD Tools README](https://github.com/cablelabs/micronets-mud-tools#11-running-the-mud-manager-manually)
 
 ## Link(s) to details on how to deploy
