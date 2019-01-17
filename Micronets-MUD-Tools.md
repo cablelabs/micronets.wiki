@@ -6,7 +6,7 @@ The Micronets MUD tools contains utilities for parsing, converting, and manipula
 
 The MUD Manager can be run as a service either [via Linux systemd](https://github.com/cablelabs/micronets-mud-tools#12-running-the-mud-manager-using-systemd) or [as a Docker container](https://github.com/cablelabs/micronets-mud-tools#13-running-the-mud-manager-using-docker).
 
-## What else does it communicate with (link to other components wiki page)
+## What else does it communicate with
 
 The MUD Manager is currently used as a utility service for the [Micronets Manager](https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/README.md) - to retrieve MUD files from a passed URI, parse the MUD, and produce host restriction declarations that can be passed to the associated [Micronets Gateway Service](https://github.com/cablelabs/micronets-gw/blob/master/README.md).
 
