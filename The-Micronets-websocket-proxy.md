@@ -12,7 +12,7 @@ The Proxy includes support for [instantiation via systemd on Linux](https://gith
 
 Currently the [Micronets Manager](https://github.com/cablelabs/micronets/wiki/Micronets-manager) and its peer [Micronets Gateway](https://github.com/cablelabs/micronets/wiki/Micronets-gateway) - which are paired one-for-one - establish their communication channel by connecting to a common URI on the Websocket Proxy. In production, the gateway and micronets manager establish a secure websocket connection using subscriber and box ID. e.g. "wss://websocket-proxy-address:port/micronets/v1/ws-proxy/sub/8675309/00224dd149bb".
 
-## What API's it provides
+## What APIs it provides
 
 The Websocket Proxy uses the standard TLS and websocket protocol messaging to establish the connection. [A simple protocol is defined by the Proxy](https://github.com/cablelabs/micronets-ws-proxy#5-websocket-message-format) [for performing the peer handshake](https://github.com/cablelabs/micronets-ws-proxy#52-hello-message-definition), [invoking REST APIs on the peers](https://github.com/cablelabs/micronets-ws-proxy#53-rest-request-definition), and [performing asynchronous notifications](https://github.com/cablelabs/micronets-ws-proxy#55-event-message-definition).
 
