@@ -14,7 +14,11 @@ The Micronets Gateway Service and dependent components start when the Gateway bo
 
 ## What else does it communicate with
 
+The Micronets Gateway is controlled via Micronets Manager and interacts with OpenVSwitch and the Linux networking facilities to setup and maintain the Micronets, a DNS server (DnsMasq) to setup device-to-address mappings and receive lease notifications, and uses the Micronets Websocket Proxy to maintain a control connection with the Micronets Manager.
+
 ## What APIs it provides
+
+The Micronets Manager provides a REST API that can be invoked directly or via the rest-over-websocket protocol defined in the Micronets Websocket Proxy. 
 
 ## Link(s) to details on how to build
 
