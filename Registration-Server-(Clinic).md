@@ -33,4 +33,4 @@ The device installs the certificate and configures the `wpa_supplicant` file. Wh
 ### Sequence Diagram
 ![](https://github.com/cablelabs/micronets-reg-server/blob/master/doc/onboarding_sequence-2.png)
 ## Installation
-Detailed instructions for building and installing the Registration Server can be found [here](https://github.com/cablelabs/micronets-reg-server)
+Detailed instructions for building and installing the Registration Server can be found [here](https://github.com/cablelabs/micronets-reg-server#Build)
