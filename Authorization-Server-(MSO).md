@@ -22,7 +22,7 @@ The Authorization Server communicates with the following Micronets components:
     + `OUT` Request a registration token to begin the device onboard sequence
     + `OUT` Request subscriber metadata
     + `OUT` (TBD) Subscriber authorization endpoint
-
+Detailed descriptions of the APIs for this server can be found [here](https://github.com/cablelabs/micronets-auth-server#API)
 ## Storage
 The following data is stored locally by the Authorization Server. Currently the storage mechanism is NEDB.
 * authorization records (user meta + access tokens)
