@@ -6,6 +6,20 @@ It consists of a Raspberry Pi Zero W, an OLED display, a Powerboost 500 charge u
 ![](https://github.com/cablelabs/micronets-pi/blob/master/device/pictures/ProtomedOperation.png)
 ## Developers
 The repository for the Protomed device is [micronets-pi](https://github.com/cablelabs/micronets-pi). In addition to the source code, it includes device construction details, a bill of materials and 3D printable STL files for the plastic case.
+
+## Messaging
+The Protomed Device communicates with the following Micronets components:
+* [Registration Server](https://github.com/cablelabs/micronets-reg-server)
+    + `OUT` Advertise Device
+    + `OUT` Request CSR Template
+    + `OUT` Request WiFi Credentials (Certificate + Metadata)
+
+## Storage
+The following data specific to micronets is stored on the device:
+* wpa_supplicant.conf (prioritized list of SSIDs and configuration)
+* public/private key pair
+* certificate (if onboarded) for subscriber wifi network
+
 ## Operation
 
 ### Battery
