@@ -2,9 +2,9 @@
 
 ## Abstract/What it does
 
-The Micronets Gateway incorporates a number of components necessary for creating and managing Micronets on the gateway - and for enforcing the Micronets policy. For example, when the [Micronets Manager](https://github.com/cablelabs/micronets/wiki/Micronets-Manager) creates a Micronet and provisions a device on it using the [Gateway Service API](https://github.com/cablelabs/micronets-gw/tree/master/micronets-gw-service#micronets-dhcp-restcrud-interface), the Gateway on-boards the device onto the gateway's wireless network, assigns the device its IP address when it joins the network, and ensures the device can only communicate according to the device-level and Micronet-level policy. 
+The Micronets Gateway incorporates a number of components necessary for creating and managing Micronets on the gateway - and for enforcing the Micronets policy. For example, when the [Micronets Manager](https://github.com/cablelabs/micronets/wiki/Micronets-Manager) creates a Micronet and provisions a device on it using the [Gateway Service API](https://github.com/cablelabs/micronets-gw/tree/master/micronets-gw-service#micronets-dhcp-restcrud-interface), the gateway on-boards the device onto the wireless network, provides the device its IP address when it joins the network, and ensures the device can only communicate according to the device-level and Micronet-level policy. 
 
-For instance, if the Micronet Manager provisions a device to only communicate with particular Micronets or devices on the controlled network or the Internet - by assigning policy to the Micronet and/or the device - the Gateway will enforce the policy by only allowing packets associated with the permitted to or from Micronets and/or devices via OpenVSwitch. 
+For instance, if the Micronet Manager provisions a device to only communicate with particular Micronets or particular devices (local or Internet) - by assigning policy to the Micronet and/or the device - the Gateway will enforce the policy by only allowing packets associated with the permitted to or from Micronets and/or devices via OpenVSwitch. 
 
 ## How is it instantiated
 
