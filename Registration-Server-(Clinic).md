@@ -7,6 +7,17 @@ The repository for the Registration Server is [micronets-reg-server](https://git
 ## Overview
 The Registration Server provides a web portal for clinic staff to manage the device onboarding process. It also provides an API for a medical device to initiate the onboard sequence, advertise itself as an available device on the web portal, submit a CSR and finally install the obtained certificate. 
 
+## Messaging
+The Registration Server communicates with the following Micronets components:
+* [Medical Device](https://github.com/cablelabs/micronets/wiki/Protomed-Device-User-Manual)
+    + `IN` Device Advertisements & Certificate Requests.
+* [Authorization Server](https://github.com/cablelabs/micronets-auth-server)
+    + `OUT` Redirect for subscriber authentication, device onboarding authorization
+* [MSO Portal](https://github.com/cablelabs/micronets-mso-portal)
+    + `OUT` Request a CSR Template on behalf of the medical device
+    + `OUT` Request a Certificate on behalf of the medical device
+
+Detailed descriptions of the APIs for this server can be found [here](https://github.com/cablelabs/micronets-reg-server#API)
 ## Operation
 ### Preliminary Setup
 The initial state of a device is that it is provisioned onto the clinic wifi, and does not yet have any subscriber network certificates or credentials. As part of the clinic provisioning, it has the URL of the registration server baked in.
@@ -32,5 +43,6 @@ The device installs the certificate and configures the `wpa_supplicant` file. Wh
 
 ### Sequence Diagram
 ![](https://github.com/cablelabs/micronets-reg-server/blob/master/doc/onboarding_sequence-2.png)
+
 ## Installation
 Detailed instructions for building and installing the Registration Server can be found [here](https://github.com/cablelabs/micronets-reg-server#Build)
