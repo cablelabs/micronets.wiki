@@ -1,2 +1,2 @@
-Welcome to the micronets wiki!
-(main page)
+## What is Micronets
+CableLabs Micronets is a next generation on-premise networking platform focused on providing adaptive security for all devices connecting to a consumer and/or SMB network and provides dynamic micro-segmentation and management of connectivity to those devices. It is designed to provide seamless and transparent security to the users without burdening them with the technical aspects of configuring the network. 
