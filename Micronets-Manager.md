@@ -1,1 +1,1 @@
-Micronets Manager Landing Page
+Micronets Manager is an application which controls and orchestrates interaction between various components in micronets platform.
