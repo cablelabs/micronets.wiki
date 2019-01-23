@@ -27,4 +27,4 @@ The Idora Client has no inbound interfaces
 If successful, the user will be logged into the Authorization Server and the onboard sequence will continue.
 
 ## Installation
-Detailed instructions for building and installing the Idora Client application can be found [here](https://github.com/cablelabs/micronets-idora-client#IdOra%20Client%20App)
+Detailed instructions for building and installing the Idora Client application can be found [here](https://github.com/cablelabs/micronets-idora-client#Setup)
