@@ -24,7 +24,7 @@ Instructions for building and running the Websocket Proxy [can be found in the M
 
 Instructions for deploying the Websocket Proxy [via Linux systemd](https://github.com/cablelabs/micronets-ws-proxy#15-running-the-websocket-proxy-using-systemd) and [via a Docker container](https://github.com/cablelabs/micronets-ws-proxy#16-running-the-websocket-proxy-using-docker) can be found in the Micronets Websocket Proxy.
 
-Instructions for [generating the Proxy's server cert/key](https://github.com/cablelabs/micronets-ws-proxy#2-setting-up-proxy-authorization-using-certificates), [generating the peer client certs/keys](https://github.com/cablelabs/micronets-ws-proxy#23-generating-the-cert-to-be-used-for-the-micronets-manager), and [generating the root certificate/key used for validating/signing the server and client certs] are also contained in the Proxy README.
+Instructions for [generating the Proxy's server cert/key](https://github.com/cablelabs/micronets-ws-proxy#2-setting-up-proxy-authorization-using-certificates) [generating the Proxy's server cert/key](https://github.com/cablelabs/micronets-ws-proxy#2-setting-up-proxy-authorization-using-certificates), [generating the peer client certs/keys](https://github.com/cablelabs/micronets-ws-proxy#23-generating-the-cert-to-be-used-for-the-micronets-manager), and [generating the root certificate/key used for validating/signing the server and client certs](https://github.com/cablelabs/micronets-ws-proxy#21-generating-the-shared-root-certificate-used-for-websocket-communication) are also contained in the Proxy README.
 
 ## Link(s) to API docs
 
