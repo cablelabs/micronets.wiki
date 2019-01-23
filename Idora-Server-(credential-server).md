@@ -1,14 +1,26 @@
 ## Abstract
 The IdOra Server serves as a custodian of access tokens (credentials) on behalf of a subscriber. The subscriber can authorize IdOra to obtain, store, and present these access tokens to pre-authorized third party services, usually for the purpose of logging the subscriber into a web page by scanning a QRCode or some other non user/password method.
 
+A web portal is provided for creating accounts, logging in/out, and configuring services for remote logins.
+
 ## Origins
 The IdOra project was originally developed by Bob Lund (CableLabs). This implementation is a derivation of the original codebase, with minor changes required to integrate it into the Micronets ecosystem.
 
 ## Developers
-The repository for the Registration Server is [micronets-idora-server](https://github.com/cablelabs/micronets-idora-server)
+The repository for the IdOra Server is [micronets-idora-server](https://github.com/cablelabs/micronets-idora-server)
 
 ## Overview
 The Idora Server provides a web portal for the subscriber to select and authorize access to third party services. This is done using standard OAUTH2 api requests to request and subsequently store the subscriber's access tokens. It also provides an API to present access tokens to pre-authorized services on behalf of the subscriber.
+
+## Messaging
+The Idora Server communicates with the following Micronets components:
+* [Idora Client](https://github.com/cablelabs/micronets-idora-client)
+    + `IN` Accepts QRCode Scans for effecting remote logins.
+* [Authorization Server](https://github.com/cablelabs/micronets-auth-server)
+    + `OUT` OAUTH redirect to MSO login for authorizing remote logins
+    + `OUT` OAUTH token refresh/revoke requests
+
+Detailed descriptions of the APIs for this server can be found [here](https://github.com/cablelabs/micronets-idora-server#API)
 
 ## Operation
 ### Website (service) Setup
@@ -20,4 +32,4 @@ The subscriber navigates to the login screen for a service that has been previou
 NOTE: IdOra is not necessarily a component of the MSO. It could easily operate independently to provide this functionality for services not owned by the MSO. For this reason, at least for now, the IdOra account and the MSO account ARE NOT THE SAME ACCOUNT. Credentials must be set up separately.
 
 ## Installation
-Detailed instructions for building and installing the IdOra Server can be found [here](https://github.com/cablelabs/micronets-idora-server)
+Detailed instructions for building and installing the IdOra Server can be found [here](https://github.com/cablelabs/micronets-idora-server#Build)
