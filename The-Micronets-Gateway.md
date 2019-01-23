@@ -34,4 +34,4 @@ Instructions on installing the Micronet Gateway components - including [installa
 
 ## Link(s) to API docs
 
-The [Micronet's Gateway API](https://github.com/cablelabs/micronets-gw/blob/master/filesystem/opt/micronets-gw/doc/interfaces.sample) is currently documented in the gateway source repository.
+The [Micronet's Gateway Service API](https://github.com/cablelabs/micronets-gw/blob/master/micronets-gw-service/README.md#micronets-dhcp-restcrud-interface) is currently documented in the gateway source repository.
