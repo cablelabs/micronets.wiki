@@ -39,4 +39,4 @@ The subscriber navigates to the IdOra portal at `https://mycable.co/idora`. The 
 The subscriber navigates to the login screen for a service that has been previously authorized (see above). When the QRCode appears, the subscriber scans it with the MSO provided mobile app. (The subscriber has already logged in to the IdOra account from the mobile app). The metadata (serviceID, sessionID) from the QRCode is sent to the IdOra Server along with the subscriber's ID. If IdOra has an access token for that subscriber/service, a remote login request is sent to this server and the subscriber is automatically logged in.
 
 ## Installation
-Detailed instructions for building and installing the Authorization Server can be found [here](https://github.com/cablelabs/micronets-auth-server)
+Detailed instructions for building and installing the Authorization Server can be found [here](https://github.com/cablelabs/micronets-auth-server#Build)
