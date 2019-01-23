@@ -1,6 +1,6 @@
 
 ## Abstract
-ProtoMed is a faux medical device that can be used to demonstrate the onboarding process for a medical device.
+Protomed is a faux medical device that can be used to demonstrate the onboarding process for a medical device.
 It consists of a Raspberry Pi Zero W, an OLED display, a Powerboost 500 charge unit, a 3.7v battery, and a variety of switches and discrete electronic components.
 
 ![](https://github.com/cablelabs/micronets-pi/blob/master/device/pictures/ProtomedOperation.png)
