@@ -7,12 +7,12 @@ Micronets Manager is an application which controls and orchestrates interaction 
 
 The Micronets Manager communicates with the following Micronets components:
 
-MSO Portal
-IN CSR Template Requests on behalf of medical device
-IN Certificate Requests on behalf of medical device
+### MSO Portal
+       * IN CSR Template Requests on behalf of medical device
+       * IN Certificate Requests on behalf of medical device
 
-MUD Tools
-IN Request MUD parsing for medical device
+### MUD Tools
+       * IN Request MUD parsing for medical device
 
 Micronets Websocket Proxy
 IN Request to setup device-to-address mappings
