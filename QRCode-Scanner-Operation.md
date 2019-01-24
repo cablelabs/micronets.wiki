@@ -9,7 +9,7 @@ The following servers are required to setup an IdOra account and link it to an M
 - micronets-auth-server
 - micronets-idora-server
 
-Note: When these servers (docker containers) are pulled and started, there should be a grandma/grandma account already created, that is authorized for MSO login via QRCode scanning.
+Note: When these servers (docker containers) are pulled and started, there should be a grandma/grandma account already created that is pre-authorized for MSO login via QRCode scanning.
 
 ## Basic Operation
 ### Account Creation
