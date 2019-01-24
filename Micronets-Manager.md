@@ -14,9 +14,9 @@ The Micronets Manager communicates with the following Micronets components:
 ### MUD Tools
        * IN Request MUD parsing for medical device
 
-Micronets Websocket Proxy
-IN Request to setup device-to-address mappings
-IN Request receive lease notifications
+### Micronets Websocket Proxy
+       * IN Request to setup device-to-address mappings
+       * IN Request receive lease notifications
 
 Detailed descriptions of the APIs can be found https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api
 
