@@ -13,3 +13,7 @@ Instructions for building and running the Micronets Manager API [can be found in
 Instructions for building and running the Micronets Manager web client [can be found in the Micronets Manager client README] (https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/app/README.md)
 
 ## Link(s) to details on how to deploy
+
+## Link(s) to API docs
+
+The [Micronet's Manager API] is currently documented in the source repository (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger).
