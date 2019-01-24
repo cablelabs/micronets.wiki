@@ -5,6 +5,21 @@ Micronets Manager is an application which controls and orchestrates interaction 
 
 ## What else does it communicate with
 
+The Micronets Manager communicates with the following Micronets components:
+
+MSO Portal
+IN CSR Template Requests on behalf of medical device
+IN Certificate Requests on behalf of medical device
+
+MUD Tools
+IN Request MUD parsing for medical device
+
+Micronets Websocket Proxy
+IN Request to setup device-to-address mappings
+IN Request receive lease notifications
+
+Detailed descriptions of the APIs can be found https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api
+
 ## What APIs it provides
 
 ## Link(s) to details on how to build
@@ -16,4 +31,4 @@ Instructions for building and running the Micronets Manager web client [can be f
 
 ## Link(s) to API docs
 
-The [Micronet's Manager API] is currently documented in the source repository (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger).
+The [Micronet's Manager API] is currently documented in the source repository (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger) and (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api).
