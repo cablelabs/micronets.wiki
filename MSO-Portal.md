@@ -7,6 +7,14 @@ MSO Portal provides 3rd party open-source components for authentication and on-b
 
 ## What else does it communicate with
 
+The MSO Portal communicates with the following Micronets components:
+
+### Micronets Manager
+       * IN CSR Template Requests on behalf of medical device
+       * IN Certificate Requests on behalf of medical device
+
+Detailed descriptions of the APIs can be found https://github.com/cablelabs/micronets-mso-portal/blob/master/README.md#api
+
 ## What APIs it provides
 
 ## Link(s) to details on how to build
