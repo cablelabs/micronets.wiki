@@ -26,7 +26,7 @@ Currently the API allows subnets/Micronets to be defined and allows devices to b
 
 ## Link(s) to details on how to build
 
-Instructions for running/building the Micronet's Gateway Service and building the installable image from source can be found in the Micronet's Gateway source repository.
+Instructions for running/building the Micronet's Gateway Service and building the installable image from source can be found in [the Micronet's Gateway source repository](https://github.com/cablelabs/micronets-gw).
 
 ## Link(s) to details on how to deploy
 
