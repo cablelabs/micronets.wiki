@@ -17,4 +17,6 @@ Instructions for building and running the MSO Portal API [can be found in the MS
 
 ## Link(s) to API docs
 
-The [MSO Portal API] is currently documented in the source repository (https://github.com/cablelabs/micronets-mso-portal/blob/master/docs/swagger/MSO_PORTAL_Open_api_3.0.json) and (https://github.com/cablelabs/micronets-mso-portal/blob/master/README.md#api).
+The [MSO Portal API] is currently documented in the source repository.
+ * Swagger Docs : (https://github.com/cablelabs/micronets-mso-portal/blob/master/docs/swagger/MSO_PORTAL_Open_api_3.0.json) 
+*  Github Docs : (https://github.com/cablelabs/micronets-mso-portal/blob/master/README.md#api)
