@@ -8,7 +8,7 @@ For instance, if the [Micronets Manager](https://github.com/cablelabs/micronets/
 
 ## How is it instantiated
 
-The Gateway has a number of components that are installed on a Debian Linux system using an installer provided with the Micronets Gateway distribution. 
+The Gateway has a number of components that are installed on a Linux system via Debian package.
 
 The [Micronets Gateway Service](https://github.com/cablelabs/micronets-gw/blob/master/micronets-gw-service/README.md) and dependent components start when the Gateway boots and immediately connects to its peer [Micronets Manager](https://github.com/cablelabs/micronets/wiki/Micronets-Manager) instance via the [Micronets Websocket Proxy](https://github.com/cablelabs/micronets/wiki/The-Micronets-websocket-proxy). If the Gateway Service isn't able to connect to its peer [Micronets Manager](https://github.com/cablelabs/micronets/wiki/Micronets-Manager), and if/when the connection is interrupted, the Gateway Service will continuously attempt to re-establish the connection to try and ensure that the Manager is able to manage the Gateway. When the Micronets Manager can't be reached, the Gateway will operate with the last settings it applied.
 
