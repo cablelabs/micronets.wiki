@@ -1,1 +1,1 @@
-MSO Portal Landing Page
+MSO Portal provides 3rd party open-source components for authentication and on-boarding of medical devices for building micronets. Its a ready to use solution which consists of REST API's
