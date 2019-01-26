@@ -19,7 +19,7 @@ Detailed descriptions of the APIs can be found https://github.com/cablelabs/micr
 
 ## Link(s) to details on how to build
 
-Instructions for building and running the MSO Portal API [can be found in the MSO Portal API README] (https://github.com/cablelabs/micronets-mso-portal/blob/master/README.md)
+Instructions for building and running the MSO Portal API [can be found in the MSO Portal API README] (https://github.com/cablelabs/micronets-mso-portal/blob/master/README.md#getting-started)
 
 ## Link(s) to details on how to deploy
 
