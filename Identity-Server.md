@@ -6,8 +6,6 @@ Identity Server is designed to create device specific x.509 certificates using a
 ## How is it instantiated
 
 
-
-
 ## What else does it communicate with
 
 The Identity Server communicates with the following Micronets components:
@@ -21,15 +19,11 @@ The Identity Server communicates with the following Micronets components:
 ## What APIs it provides
 
 
-
-
 ## Link(s) to details on how to build
-
-
+Instructions for building and running the Identity Server API [can be found in the Identity Server API README] (https://github.com/cablelabs/identity-service/blob/master/README.md)
 
 ## Link(s) to details on how to deploy
 
 
 
-## Link(s) to API docs
 
