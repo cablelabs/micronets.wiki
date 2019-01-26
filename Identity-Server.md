@@ -1,6 +1,7 @@
 # Identity Server
 
 ## Abstract/What it does
+Identity Server is designed to create device specific x.509 certificates using a subscriber root certificate.
 
 ## How is it instantiated
 
