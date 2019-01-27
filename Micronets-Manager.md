@@ -21,6 +21,9 @@ The Micronets Manager communicates with the following Micronets components:
 Detailed descriptions of the APIs can be found https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api
 
 ## What APIs it provides
+Micronets Manager API's orchestrate the overall services delivery to the devices and ultimately to the
+user. Several micro services are engaged and managed by the Micronets Manager (e.g., SDN controller, DHCP, DNS,
+AAA/identity servers).
 
 ## Link(s) to details on how to build
 Instructions for building and running the Micronets Manager API [can be found in the Micronets Manager API README] (https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/README.md)
