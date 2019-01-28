@@ -30,7 +30,35 @@ Instructions for running/building the Micronet's Gateway Service and building th
 
 ## Link(s) to details on how to deploy
 
-Instructions on installing the Micronet Gateway components - including [installation of the Micronets Gateway Debian package](https://github.com/cablelabs/micronets-gw/blob/master/README.md#installing-the-debian-package-for-the-micronets-gateway), [installation of package dependencies](https://github.com/cablelabs/micronets-gw/blob/master/micronets-gw-service/README.md#dependencies), and configuration of [the /etc/network/interfaces file](https://github.com/cablelabs/micronets-gw/blob/master/filesystem/opt/micronets-gw/doc/interfaces.sample) - can be found in the Micronet Gateway source repository.
+The Debian installer (and its dependancies) are in the Cablelabs Artifactory.
+
+For Ubuntu 16.04 LTS, the following dependent packages should be installed:
+
+* [libpython3.6-minimal_3.6.5-5~16.04.york1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/libpython3.6-minimal_3.6.5-5~16.04.york1_amd64.deb)
+* [libpython3.6-stdlib_3.6.5-5~16.04.york1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/libpython3.6-stdlib_3.6.5-5~16.04.york1_amd64.deb)
+* [python3.6-minimal_3.6.5-5~16.04.york1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/python3.6-minimal_3.6.5-5~16.04.york1_amd64.deb)
+* [python3.6_3.6.5-5~16.04.york1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/python3.6_3.6.5-5~16.04.york1_amd64.deb)
+* [libopenvswitch_2.9.2-1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/libopenvswitch_2.9.2-1_amd64.deb)
+* [openvswitch-common_2.9.2-1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/openvswitch-common_2.9.2-1_amd64.deb)
+* [openvswitch-switch_2.9.2-1_amd64.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/openvswitch-switch_2.9.2-1_amd64.deb)
+
+Note that for Debian releases newer than 16.04, the Python 3.6 packages should not be required.
+
+The Debian package with the Micronets Gateway components can be downloaded from:
+
+* [micronets-gw-current.deb](https://community.cablelabs.com/mvn/micronets-dpkg/pool/micronets-gw-current.deb)
+
+Note that support for installation via an apt repository is in-progress. In the meantime, each of the above packages can be downloaded via curl or wget and installed via dpkg. e.g.
+
+```
+wget https://community.cablelabs.com/mvn/micronets-dpkg/pool/micronets-gw-current.deb
+dpkg -i micronets-gw-current.deb
+```
+
+After installation of the gateway packages, the gateway's `/etc/network/interfaces` file needs to be configured according to the gateway's connectivity and installed network interfaces. An 
+[example /etc/network/interfaces file](https://github.com/cablelabs/micronets-gw/blob/master/filesystem/opt/micronets-gw/doc/interfaces.sample) can be found in the Micronet Gateway source repository. 
+
+After the `interfaces` file is configured, the gateway should be rebooted for the changes to take effect.
 
 ## Link(s) to API docs
 
