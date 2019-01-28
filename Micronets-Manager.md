@@ -2,6 +2,8 @@
 Micronets Manager is an application which controls and orchestrates interaction between various components in micronets platform. It is the critical element that orchestrates all Micronets activities, most notably the creation of rules that manage device connectivity within the home and cable operator network to deliver services.It enables to create / update / view micronets and consists of REST API's and user friendly web interface.
 
 ## How is it instantiated
+The MUD Manager can be run as a node process [via npm commands](https://github.com/cablelabs/micronets-manager#getting-started) or [as a Docker container](https://github.com/cablelabs/micronets-manager#getting-started).
+
 
 ## What else does it communicate with
 
