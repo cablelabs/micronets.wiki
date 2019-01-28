@@ -24,6 +24,8 @@ Instructions for building and running the MSO Portal API [can be found in the MS
 
 ## Link(s) to details on how to deploy
 
+Detailed instructions for deploying the Micronets manager can be found [here](Detailed instructions for deploying the Micronets manager can be found [here](https://github.com/cablelabs/micronets-mso-portal#12-running-the-mso-portal-using-docker)
+
 ## Link(s) to API docs
 
 The [MSO Portal API] is currently documented in the source repository.
