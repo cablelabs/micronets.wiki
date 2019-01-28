@@ -34,6 +34,8 @@ Instructions for building and running the Micronets Manager web client [can be f
 
 ## Link(s) to details on how to deploy
 
+Detailed instructions for deploying the Micronets manager can be found [here](https://github.com/cablelabs/micronets-manager#12-running-the-micronets-manager-using-docker)
+
 ## Link(s) to API docs
 
 The [Micronet's Manager API] is currently documented in the source repository (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger) and (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api).
