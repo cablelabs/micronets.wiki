@@ -4,6 +4,7 @@
 MSO Portal provides 3rd party open-source components for authentication and on-boarding of medical devices for building micronets. Its a ready to use solution which consists of REST API's.
 
 ## How is it instantiated
+The MSO Portal can be run manually [via npm commands](https://github.com/cablelabs/micronets-mso-portal#11-running-the-mso-portal-manually) or [as a Docker container](https://github.com/cablelabs/micronets-mso-portal#12-running-the-mso-portal-using-docker).
 
 ## What else does it communicate with
 
