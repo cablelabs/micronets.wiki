@@ -28,7 +28,7 @@ user. Several micro services are engaged and managed by the Micronets Manager (e
 AAA/identity servers).
 
 ## Link(s) to details on how to build
-Instructions for building and running the Micronets Manager API [can be found in the Micronets Manager API README] (https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/README.md#11-running-the-micronets-manager-manually)
+Instructions for building and running the Micronets Manager API [can be found in the Micronets Manager API README] (https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/README.md#getting-started)
 
 Instructions for building and running the Micronets Manager web client [can be found in the Micronets Manager client README] (https://github.com/cablelabs/micronets-manager/blob/micronets-manager-integration/app/README.md)
 
