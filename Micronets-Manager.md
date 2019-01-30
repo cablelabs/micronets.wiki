@@ -38,4 +38,6 @@ Detailed instructions for deploying the Micronets manager can be found [here](ht
 
 ## Link(s) to API docs
 
-The [Micronet's Manager API] is currently documented in the source repository (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger) and (https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api).
+The Micronet Manager API's is currently documented in the source repository.
+[Swagger Docs](https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/docs/swagger).  
+[Github Documentation](https://github.com/cablelabs/micronets-manager/tree/micronets-manager-integration/api#api).
