@@ -20,10 +20,10 @@ The Identity Server communicates with the following Micronets components:
 
 
 ## Link(s) to details on how to build
-Instructions for building and running the Identity Server API [can be found in the Identity Server API README] (https://github.com/cablelabs/identity-service/blob/master/README.md)
+Instructions for building and running the Identity Server API [can be found in the Identity Server API README](https://github.com/cablelabs/identity-service/blob/master/README.md#11-running-the-identity-server-manually)
 
 ## Link(s) to details on how to deploy
-
+Instructions for running the Identity Server API [can be found in the Identity Server API README](https://github.com/cablelabs/identity-service/blob/master/README.md#12-running-the-identity-server-using-docker)
 
 
 
