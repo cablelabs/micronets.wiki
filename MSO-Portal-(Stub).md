@@ -2,7 +2,7 @@
 The MSO Portal (Stub) is a placeholder for MSO Portal, used to test the front end components without a functioning backend present.
 
 ## Developers
-The repository for the Authorization Server is [micronets-mso-portal-stub](https://github.com/cablelabs/micronets-mso-portal-stub)
+The repository for the MSO Portal (stub) is [micronets-mso-portal-stub](https://github.com/cablelabs/micronets-mso-portal-stub)
 
 ## Overview
 The MSO Portal (Stub) has a subset of the MSO Portal exposed API methods, specifically as pertains to the Authorization Server and the Registration Server.
