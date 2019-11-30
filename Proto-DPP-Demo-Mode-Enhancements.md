@@ -1,4 +1,3 @@
-# Proto DPP Demo Mode Enhancements
 This preliminary document describes the new screens and behavior for "Demo Mode" on the Raspberry Pi STA (IoT) device.
 
 ## Enabling Demo Mode
