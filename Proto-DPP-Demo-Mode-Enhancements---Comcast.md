@@ -1,11 +1,12 @@
-This preliminary document describes the new screens and behavior for "Demo Mode" on the Raspberry Pi STA (IoT) device.
+This preliminary document describes the new screens and behavior for "Demo Mode" on the Raspberry Pi STA (IoT) device. (Comcast specific UI)
 
 ## Enabling Demo Mode
 The following default settings in `/etc/micronets/config/config.json` are used to control demo mode.
 ```
   "demo": true,
-  "splash_animation_seconds": 10,
-  "onboard_animation_seconds": 5
+  "splashAnimationSeconds": 10,
+  "onboardAnimationSeconds": 5,
+  "comcast": true
 ```
 
 ## Startup Sequence
@@ -23,46 +24,43 @@ If the Pi connects to a pre-provisioned SSID during startup, the splash animatio
  - power/restart
 <br/><br/><br/>
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/splash1.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-splash1.jpg)
 
 **Figure 1:** Splash Animation without ethernet
 <br/><br/><br/>
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/splash2.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-splash2.jpg)
 
 **Figure 2:** Splash Animation with ethernet
 <br/><br/><br/>
 
 ## Status Screen
 At the end of the splash animation and at the end of an onboard operation, the display will reflect one of four states:
-- The wifi adaptor has not been provisioned
-- The wifi adaptor has been provisioned but failed to associate with the SSID
-- The wifi adaptor has associated with the SSID but was unable to acquire an IP address
+- The wifi adaptor is not connected. This can be due to several conditions:
+  + The adapter is not provisioned, i.e. has not received credentials via DPP
+  + The adapter has been provisioned, but was not able to associate with the SSID
+  + The adapter has associated with the SSID, but was unable to obtain an IP address via DHCP
 - The wifi adaptor has associated with the SSID and has acquired an IP address
 
 <br/><br/><br/>
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status1.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status1.jpg)
 
-**Figure 3:** Status Screen - Not Provisioned
-<br/><br/><br/>
-
-
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status2.jpg)
-
-**Figure 4:** Status Screen - Not Connected
-<br/><br/><br/>
-
-
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status3.jpg)
-
-**Figure 5:** Status Screen - Connected, but no IP address
+**Figure 3:** Status Screen - Not Connected
 <br/><br/><br/>
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status4.jpg)
 
-**Figure 6:** Status Screen - Connected with IP address
+**Figure 4:** Status Screen - Successfully connected
 <br/><br/><br/>
+
+**Note:** The password is truncated if over 16 characters and ellipses are added:
+
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status4a.jpg)
+
+**Figure 4:** Status Screen - Successfully connected
+<br/><br/><br/>
+
 
 ## Onboard Sequence
 Clicking the PLUS icon begins the onboarding sequence. A QR Code is displayed on the screen. Once the QR Code is scanned using the mobile configurator UI (Or tapped as a bypass operation), the DPP negotiation begins.
@@ -73,26 +71,22 @@ Clicking the PLUS icon begins the onboarding sequence. A QR Code is displayed on
  - the countdown is canceled immediately
  - the QR Code is erased
  - a fireworks animation appears for 5 seconds
- - the status screen appears with a success status: (Figure 6).
+ - the status screen appears with a success status: (Figure 4).
 
 #### If the DPP onboarding fails:
  - the countdown reaches zero
  - the QR Code is erased
- - the status screen appears with a failed status:
-    + Not provisioned (Figure 3)
-    + Not associated (Figure 4)
-    + Connected, but no IP address (Figure 5)
+ - the status screen appears with a failed status: (Figure 3)
 <br/><br/><br/>
-
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/qrcode.jpg)
 
-**Figure 7:** Onboard Screen - QR Code displayed
+**Figure 5:** Onboard Screen - QR Code displayed
 <br/><br/><br/>
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/fireworks.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-fireworks.jpg)
 
-**Figure 8:** Onboard Success - Fireworks animation displayed
+**Figure 6:** Onboard Success - Fireworks animation displayed
 <br/><br/><br/>
 
 **Note:** You can cancel the onboard animation at any time by tapping on the animation or using any of the 4 function buttons:
