@@ -49,7 +49,7 @@ At the end of the splash animation and at the end of an onboard operation, the d
 **Figure 3:** Status Screen - Not Connected
 <br/><br/><br/>
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status4.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status4.jpg)
 
 **Figure 4:** Status Screen - Successfully connected
 <br/><br/><br/>
