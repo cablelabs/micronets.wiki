@@ -53,7 +53,7 @@ If the `Not Connected` screen is displayed (Figure 3), you can tap on the screen
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status1a.jpg)
 
-**Figure 4:** Message Window - Successfully connected
+**Figure 4:** Message Window - Debug Information
 <br/><br/><br/>
 
 
