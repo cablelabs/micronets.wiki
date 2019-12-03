@@ -49,16 +49,25 @@ At the end of the splash animation and at the end of an onboard operation, the d
 **Figure 3:** Status Screen - Not Connected
 <br/><br/><br/>
 
+If the `Not Connected` screen is displayed (Figure 3), you can tap on the screen to toggle the message window, which will give detailed information about the failure:
+
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status1a.jpg)
+
+**Figure 4:** Message Window - Successfully connected
+<br/><br/><br/>
+
+
+
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status4.jpg)
 
-**Figure 4:** Status Screen - Successfully connected
+**Figure 5:** Status Screen - Successfully connected
 <br/><br/><br/>
 
 **Note:** The psk/password is truncated if over 16 characters and ellipses are added:
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status4a.jpg)
 
-**Figure 4:** Status Screen - Successfully connected (long psk/password)
+**Figure 6:** Status Screen - Successfully connected (long psk/password)
 <br/><br/><br/>
 
 
@@ -71,7 +80,7 @@ Clicking the PLUS icon begins the onboarding sequence. A QR Code is displayed on
  - the countdown is canceled immediately
  - the QR Code is erased
  - a fireworks animation appears for 5 seconds
- - the status screen appears with a success status: (Figure 4).
+ - the status screen appears with a success status: (Figure 5).
 
 #### If the DPP onboarding fails:
  - the countdown reaches zero
@@ -81,12 +90,12 @@ Clicking the PLUS icon begins the onboarding sequence. A QR Code is displayed on
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/qrcode.jpg)
 
-**Figure 5:** Onboard Screen - QR Code displayed
+**Figure 6:** Onboard Screen - QR Code displayed
 <br/><br/><br/>
 
 ![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-fireworks.jpg)
 
-**Figure 6:** Onboard Success - Fireworks animation displayed
+**Figure 7:** Onboard Success - Fireworks animation displayed
 <br/><br/><br/>
 
 **Note:** You can cancel the onboard animation at any time by tapping on the animation or using any of the 4 function buttons:
