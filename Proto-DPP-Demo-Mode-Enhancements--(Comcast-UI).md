@@ -35,7 +35,7 @@ If the Pi connects to a pre-provisioned SSID during startup, the splash animatio
 <br/><br/><br/>
 
 ## Status Screen
-At the end of the splash animation and at the end of an onboard operation, the display will reflect one of four states:
+At the end of the splash animation and at the end of an onboard operation, the display will reflect one of two states:
 - The wifi adaptor is not connected. This can be due to several conditions:
   + The adapter is not provisioned, i.e. has not received credentials via DPP
   + The adapter has been provisioned, but was not able to associate with the SSID
