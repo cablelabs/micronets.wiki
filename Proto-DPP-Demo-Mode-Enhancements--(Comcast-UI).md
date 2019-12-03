@@ -54,11 +54,11 @@ At the end of the splash animation and at the end of an onboard operation, the d
 **Figure 4:** Status Screen - Successfully connected
 <br/><br/><br/>
 
-**Note:** The password is truncated if over 16 characters and ellipses are added:
+**Note:** The psk/password is truncated if over 16 characters and ellipses are added:
 
-![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/status4a.jpg)
+![](https://github.com/cablelabs/micronets-pi/blob/cablelabs/sjohnson/comcast-demo/device-gen2/images/cc-status4a.jpg)
 
-**Figure 4:** Status Screen - Successfully connected
+**Figure 4:** Status Screen - Successfully connected (long psk/password)
 <br/><br/><br/>
 
 
