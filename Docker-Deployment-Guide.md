@@ -57,7 +57,10 @@ docker pull community.cablelabs.com:4567/micronets-docker/micronets-reg-server:r
 docker rm -f micronets-reg-server
 
 # Run the image (create a container) and give it a name.
+# Using the latest image:
 docker run -d --name=micronets-reg-server -e someenv -p 3000:3000 community.cablelabs.com:4567/micronets-docker/micronets-reg-server:latest
+# OR -Using a tagged image
+docker run -d --name=micronets-reg-server -e someenv -p 3000:3000 community.cablelabs.com:4567/micronets-docker/micronets-reg-server:nccoe-build-3
 ```
 
 ## Ensuring your docker container restarts on reboot
