@@ -38,15 +38,20 @@ Publish the Docker image to your remote registry.
 ## Deployment
 Docker containers can be named at runtime. Doing so will ensure that the container created with `docker run` can be stopped and restarted using the name given to the container. It also allows the container to be started and stopped using the standard unix `systemd` facility.
 
-### Docker image installation
-To download a Docker image from a remote repository, use the `docker pull` command:
+### Docker Image Installation
+To download a Docker image from a remote repository, use the `docker pull` command. You can either:
+- download the latest version 
+- download a specific tag (e.g. 'release-123') 
 
 ```
 # Log in with your remote registry credentials
 docker login
 
-# Retrieve the image
+# Retrieve the image (latest version)
 docker pull community.cablelabs.com:4567/micronets-docker/micronets-reg-server:latest`
+
+# OR - Retrieve a specific tagged image, e.g. 'release-123')
+docker pull community.cablelabs.com:4567/micronets-docker/micronets-reg-server:release-123`
 
 # Remove the container first, if it exists (cannot create a named container with the same name)
 docker rm -f micronets-reg-server
@@ -54,8 +59,16 @@ docker rm -f micronets-reg-server
 # Run the image (create a container) and give it a name.
 docker run -d --name=micronets-reg-server -e someenv -p 3000:3000 community.cablelabs.com:4567/micronets-docker/micronets-reg-server:latest
 ```
+
+## Ensuring your docker container restarts on reboot
+There are several methods for doing this. 
+### Using the docker restart flag
+This is the easiest solution. Just add the `--restart unless-stopped` flag to the run command:
+```
+docker run -d --name=micronets-reg-server --restart unless-stopped ...
+```
 ### Create a systemd configuration file
-This will ensure that your Docker container will start every time the system reboots.
+This is another solution - if you prefer to use systemd services.
 Add a configuration file: `/etc/systemd/system/micronets-reg-server.service`
 
 ```
