@@ -5,6 +5,9 @@ Docker images are created on development/build machines and published to a remot
 * A private registry host, such as **Artifactory** or **GitLab** must be setup as place to store the docker images
 * Docker and all dependencies have to be installed on both build and deployment environments
 
+## About This Guide
+This guide uses an example docker image name: `micronets-reg-server`. Replace this with the name of your docker image in the examples below.
+
 ## Build Setup
 In the root directory of the project, create a Dockerfile similar to this:
 ```
